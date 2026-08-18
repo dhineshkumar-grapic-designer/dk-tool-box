@@ -1,0 +1,98 @@
+body {
+  font-family: 'Courier New', monospace;
+  background: linear-gradient(270deg, #d1c4e9, #b39ddb, #9575cd);
+  background-size: 600% 600%;
+  animation: gradientShift 25s ease infinite;
+  text-align: center;
+  padding: 40px;
+  color: #212121;
+}
+
+h2 {
+  color: #4527a0;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin: 10px 0;
+}
+
+input {
+  padding: 10px;
+  margin: 10px auto;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  transition: 0.3s;
+  width: 200px;
+}
+
+input:focus {
+  border-color: #4527a0;
+  box-shadow: 0 0 12px #4527a0;
+  animation: pulse 1.5s infinite;
+}
+
+button {
+  background: #4527a0;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: pulse 2s infinite;
+}
+
+button:hover {
+  background: #311b92;
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  animation: slideIn 1.5s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  body {
+    padding: 20px;
+    animation: none; /* reduce heavy animations for mobile */
+  }
+  input, button {
+    width: 90%;
+    margin: 10px auto;
+    display: block;
+    animation: none;
+  }
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DK Length Converter</title>
+  <link rel="stylesheet" href="length.css">
+
+</head>
+<body>
+  <h2>Length Converter</h2>
+  <label>Centimeters:</label>
+  <input type="number" id="cm"><br><br>
+  <button onclick="convertLength()">Convert</button>
+  <p id="result"></p>
+
+  <script>
+    function convertLength() {
+      let cm = document.getElementById("cm").value;
+      let meters = cm / 100;
+      let km = cm / 100000;
+      let inches = (cm / 2.54).toFixed(2);
+      let feet = (cm / 30.48).toFixed(2);
+
+      document.getElementById("result").innerHTML =
+        `${cm} cm = ${meters} m | ${km} km | ${inches} in | ${feet} ft`;
+    }
+  </script>
+</body>
+</html>

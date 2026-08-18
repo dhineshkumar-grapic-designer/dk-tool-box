@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DK Time Converter</title>
+  <link rel="stylesheet" href="time.css">
+
+</head>
+<body>
+  <h2>Time Converter</h2>
+  <label>Hours:</label>
+  <input type="number" id="hours"><br><br>
+  <button onclick="convertTime()">Convert</button>
+  <p id="result"></p>
+
+  <script>
+    function convertTime() {
+      let h = document.getElementById("hours").value;
+      let minutes = h * 60;
+      let seconds = h * 3600;
+
+      document.getElementById("result").innerHTML =
+        `${h} hr = ${minutes} min | ${seconds} sec`;
+    }
+  </script>
+</body>
+</html>

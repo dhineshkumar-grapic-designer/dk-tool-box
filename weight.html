@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DK Weight Converter</title>
+  <link rel="stylesheet" href="weight.css">
+
+</head>
+<body>
+  <h2>Weight Converter</h2>
+  <label>Kilograms:</label>
+  <input type="number" id="kg"><br><br>
+  <button onclick="convertWeight()">Convert</button>
+  <p id="result"></p>
+
+  <script>
+    function convertWeight() {
+      let kg = document.getElementById("kg").value;
+      let grams = kg * 1000;
+      let pounds = (kg * 2.20462).toFixed(2);
+      let ounces = (kg * 35.274).toFixed(2);
+
+      document.getElementById("result").innerHTML =
+        `${kg} kg = ${grams} g | ${pounds} lbs | ${ounces} oz`;
+    }
+  </script>
+</body>
+</html>

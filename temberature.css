@@ -1,0 +1,48 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(270deg, #f8bbd0, #f48fb1, #f06292);
+  background-size: 600% 600%;
+  animation: gradientShift 20s ease infinite;
+  text-align: center;
+  padding: 40px;
+}
+
+h2 {
+  color: #880e4f;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+input {
+  padding: 8px;
+  margin: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ad1457;
+  box-shadow: 0 0 10px #ad1457;
+}
+
+button {
+  background: #ad1457;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: pulse 2s infinite;
+}
+
+button:hover {
+  background: #880e4f;
+  transform: scale(1.1);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  animation: fadeIn 1.5s ease-in-out;
+}

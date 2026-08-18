@@ -1,0 +1,53 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(270deg, #a5d6a7, #81c784, #66bb6a);
+  background-size: 600% 600%;
+  animation: gradientShift 25s ease infinite;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+h2 {
+  color: #1b5e20;
+  font-size: 2rem;
+  animation: fadeIn 1s ease-in-out;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #2e7d32;
+  box-shadow: 0 0 15px #2e7d32;
+  animation: pulse 1.5s infinite;
+}
+
+button {
+  background: #2e7d32;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: pulse 2s infinite;
+}
+
+button:hover {
+  background: #1b5e20;
+  transform: scale(1.1);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  animation: fadeIn 1.5s ease-in-out;
+}

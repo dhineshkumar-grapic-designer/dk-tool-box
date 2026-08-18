@@ -1,0 +1,48 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(270deg, #bbdefb, #90caf9, #64b5f6);
+  background-size: 600% 600%;
+  animation: gradientShift 22s ease infinite;
+  text-align: center;
+  padding: 40px;
+}
+
+h2 {
+  color: #1565c0;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+input {
+  padding: 8px;
+  margin: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #1565c0;
+  box-shadow: 0 0 10px #1565c0;
+}
+
+button {
+  background: #1565c0;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: pulse 2s infinite;
+}
+
+button:hover {
+  background: #0d47a1;
+  transform: scale(1.1);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  animation: slideIn 1.5s ease-in-out;
+}
